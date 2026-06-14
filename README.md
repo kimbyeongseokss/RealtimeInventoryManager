@@ -1,44 +1,90 @@
-﻿# 실시간 재고관리 프로그램
+﻿실시간 재고관리 프로그램
+프로젝트 소개
 
-## 개발 환경
-- Visual Studio 2022
-- C# Windows Forms
-- .NET 8.0
-- SQLite
-- NuGet 패키지: Microsoft.Data.Sqlite
+본 프로그램은 재고 품목을 등록하고 입고·출고 내역을 관리할 수 있는 실시간 재고관리 프로그램입니다. 사용자는 품목을 등록, 수정, 삭제할 수 있으며 현재 재고 수량과 부족 재고 상태를 확인할 수 있습니다. 또한 SQLite 데이터베이스를 사용하여 프로그램 종료 후에도 데이터를 유지할 수 있습니다.
 
-## 실행 방법
-1. `RealtimeInventoryManager.sln` 파일을 Visual Studio 2022로 엽니다.
-2. 상단 메뉴에서 `빌드 > 솔루션 빌드`를 실행합니다.
-3. `시작` 버튼을 눌러 실행합니다.
-4. 최초 실행 시 `inventory.db` 파일이 자동 생성됩니다.
+개발 환경
+Language : C#
+Framework : .NET 8
+UI : Windows Forms
+Database : SQLite
+IDE : Visual Studio 2022
+Design Pattern : Singleton Pattern
+실행 방법
+1. 프로젝트 다운로드
 
-## 로그인 계정
-- 관리자: admin / 1234
-- 일반 사용자: user / 1234
+GitHub 저장소를 Clone 하거나 ZIP 파일로 다운로드합니다.
 
-## 포함 기능
-- 로그인
-- 품목 등록 / 수정 / 삭제
-- 입고 처리 / 출고 처리
-- 재고 조회 / 검색 / 정렬
-- 부족 알림 확인
-- 입출고 이력 확인
-- SQLite DB 자동 생성
+git clone https://github.com/사용자명/InventoryManagementSystem.git
+2. 프로젝트 실행
+Visual Studio 2022 실행
+InventoryManagementSystem.sln 파일 열기
+NuGet 패키지 복원
+빌드(Build) 실행
+시작(F5) 버튼 클릭
+3. 로그인
 
-## DB Browser에서 DB 확인 방법
-실행 후 아래 경로에 DB 파일이 생성됩니다.
+프로그램 실행 후 아래 계정으로 로그인할 수 있습니다.
 
-`bin\Debug\net8.0-windows\inventory.db`
+관리자 계정
+ID : admin
+PW : 1234
 
-DB Browser for SQLite에서 해당 파일을 열면 Items, Transactions, Users, Notifications 테이블을 확인할 수 있습니다.
+일반 사용자 계정
+ID : user
+PW : 1234
+주요 기능
+로그인 기능
+사용자 로그인 기능 제공
+관리자 및 일반 사용자 계정 지원
+품목 등록 기능
+품목코드, 품목명, 카테고리 등록
+초기 수량 및 임계수량 설정 가능
+재고 조회 기능
+등록된 전체 품목 조회
+현재 재고 수량 확인 가능
+재고 검색 기능
+품목명 또는 품목코드 검색
+원하는 품목 빠른 조회 가능
+품목 수정 기능
+등록된 품목 정보 수정
+수량 및 임계수량 변경 가능
+품목 삭제 기능
+불필요한 품목 삭제 가능
+입고 처리 기능
+선택한 품목의 재고 수량 증가
+입고 내역 자동 저장
+출고 처리 기능
+선택한 품목의 재고 수량 감소
+재고 부족 시 출고 제한
+부족 재고 알림 기능
+현재 수량이 임계수량 이하인 품목 표시
+부족 재고 현황 확인 가능
+입출고 이력 관리 기능
+입고 및 출고 내역 저장
+재고 변동 기록 관리
+데이터 저장 기능
+SQLite 데이터베이스 사용
+프로그램 종료 후에도 데이터 유지
+데이터베이스
 
-## 발표 시연 순서 추천
-1. admin / 1234로 로그인
-2. 품목 등록
-3. 입고 처리
-4. 출고 처리
-5. 현재 재고보다 많은 수량 출고 시도
-6. 부족 알림 확인
-7. 입출고 이력 확인
-8. DB Browser에서 inventory.db 확인
+본 프로그램은 SQLite 데이터베이스를 사용합니다.
+
+inventory.db
+
+주요 테이블
+
+Users
+Items
+Transactions
+Notifications
+향후 개선 사항
+엑셀 내보내기 기능
+자동 백업 기능
+사용자 권한 관리 기능 강화
+재고 통계 및 그래프 기능 추가
+관리자 전용 기능 추가
+개발자
+
+컴퓨터전자공학과
+실시간 재고관리 프로그램 프로젝트
